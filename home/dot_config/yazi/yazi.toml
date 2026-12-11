@@ -2,3 +2,11 @@
 edit = [
 	{ run = 'hx "$@"', block = true, desc = "Helix", for = "unix" },
 ]
+
+# Open text/code in Helix (the selected file) instead of yazi's $EDITOR default.
+[open]
+prepend_rules = [
+	{ mime = "text/*", use = "edit" },
+	{ mime = "application/{json,x-yaml,toml,x-sh,x-shellscript}", use = "edit" },
+	{ url = "*.{md,toml,yml,yaml,json,lua,ps1,conf}", use = "edit" },
+]

@@ -30,7 +30,6 @@ chezmoi apply
 The chezmoi source directory is only ever pulled into. Author changes in a separate normal clone (e.g. `~/src/dotfiles` or `Desktop\Github\dotfiles`), push, then in the home directory:
 
 ```sh
-dotfiles pull && dotfiles diff && dotfiles apply
+chezmoi git -- pull --ff-only && chezmoi diff && chezmoi apply
 ```
 
-The `dotfiles` function (PowerShell profile, `.zshrc`) is a restricted chezmoi wrapper: `pull`, `diff`, `apply`, `status`, `verify`, `managed`, `doctor`. It refuses `add`, `edit`, `re-add`, `forget`, etc.
