@@ -1,6 +1,6 @@
 [opener]
 edit = [
-	{ run = 'hx "$@"', block = true, desc = "Helix", for = "unix" },
+	{ run = 'hx %s', block = true, desc = "Helix", for = "unix" },
 ]
 
 # Open text/code in Helix (the selected file) instead of yazi's $EDITOR default.
